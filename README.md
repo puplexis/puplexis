@@ -30,3 +30,6 @@ $${\color{#CEAF92}−−−−−−−−˚₊‧꒰ა☆໒꒱‧₊˚˗−�
 $${\color{#853d7d}haiihioohi}$$ $${\color{#853d7d}gift}$$ $${\color{#853d7d}me}$$ $${\color{#853d7d}wemmbu}$$ $${\color{#853d7d}or}$$ $${\color{#853d7d}spoke}$$ $${\color{#853d7d}skins}$$ $${\color{#853d7d}please}$$ $${\color{#853d7d}!!}$$ $${\color{#853d7d}:3}$$ ㅤ</br>
 
 
+<p align="center">
+  <img src="ssstik.io_1797809775314-ezgif.com-video-to-gif-converter.gif" width="600">
+</p>
