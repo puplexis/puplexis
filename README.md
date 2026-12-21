@@ -29,3 +29,6 @@ $${\color{#CEAF92}−−−−−−−−˚₊‧꒰ა☆໒꒱‧₊˚˗−�
 <p align="center">
 $${\color{#853d7d}haiihioohi}$$ $${\color{#853d7d}gift}$$ $${\color{#853d7d}me}$$ $${\color{#853d7d}wemmbu}$$ $${\color{#853d7d}or}$$ $${\color{#853d7d}spoke}$$ $${\color{#853d7d}skins}$$ $${\color{#853d7d}please}$$ $${\color{#853d7d}!!}$$ $${\color{#853d7d}:3}$$ ㅤ</br>
 
+<p align="center">
+<img width="200" height="400" alt="wemmmbuuu" src="https://github.com/user-attachments/assets/473dc4d7-4845-4e9c-83c6-361b48b3c651" />
+<p>
